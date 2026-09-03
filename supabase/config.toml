@@ -1,0 +1,13 @@
+project_id = "xtjmkhciuuebkfubthpl"
+
+[functions.generate-predictions]
+verify_jwt = false
+
+[functions.analyze-water]
+verify_jwt = false
+
+[functions.weather-predictions]
+verify_jwt = false
+
+[functions.detect-oil-spill]
+verify_jwt = false
